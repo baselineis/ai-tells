@@ -51,3 +51,14 @@ test('every entry has text to find and a plainer choice', () => {
 test('stems cover the -ing forms', () => {
   assert.equal(check('This underscoring is fine.')[0].label, 'underscore');
 });
+
+test('new tells: puffery, chat leftovers and not-only', () => {
+  const labels = (t) => check(t).map((h) => h.label);
+  assert.deepEqual(labels('The museum serves as a focal point, nestled in the heart of town.'),
+    ['serves as', 'focal point', 'nestled', 'in the heart of']);
+  assert.deepEqual(labels('Great question! You’re absolutely right. Let me know if it helps.'),
+    ['great question', "you're absolutely right", 'let me know if']);
+  assert.deepEqual(labels("It's not only faster but also cheaper."), ['“Not only X, but also Y”']);
+  assert.deepEqual(labels('She was emphasising it, enhancing it, bolstering it.'),
+    ['emphasise', 'enhance', 'bolster']);
+});

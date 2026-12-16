@@ -70,6 +70,17 @@ Some tells are structures. Swapping a word doesn't fix them; the sentence has to
 
 {shapes}
 
+## Sources
+
+Entries come from editing AI drafts and from research on which words language models overuse:
+
+- Wikipedia, [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), the field guide kept by WikiProject AI Cleanup.
+- Kobak et al., [Delving into LLM-assisted writing in biomedical publications through excess vocabulary](https://www.science.org/doi/10.1126/sciadv.adt3813), Science Advances, 2025.
+- Juzek and Ward, [Why does ChatGPT "delve" so much?](https://aclanthology.org/2025.coling-main.426.pdf), COLING 2025.
+- Reinhart et al., [Do LLMs write like humans?](https://pnas.org/doi/10.1073/pnas.2422455122), PNAS, 2025.
+
+Which words give a model away changes as models change. "Delve" peaked in 2023 and has mostly faded; "highlight", "enhance" and "showcase" took over. The list will move with them.
+
 ## Contributing
 
 Spotted a tell that belongs here? Open an issue or a pull request with the word, a plainer choice, and an example of it in the wild. Entries need to be things models overuse, not just words someone dislikes.

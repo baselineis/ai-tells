@@ -1,6 +1,6 @@
 {
   "name": "ai-tells",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Words, phrases and sentence shapes that make writing read as AI-generated, with a plainer choice for each. JSON list plus a tiny checker.",
   "type": "module",
   "main": "index.js",

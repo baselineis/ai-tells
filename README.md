@@ -1,6 +1,6 @@
 # AI tells
 
-Words, phrases and sentence shapes that readers have learned to read as machine-written, with a plainer choice for each. 62 entries and 4 sentence patterns, as JSON and CSV, plus a tiny zero-dependency checker.
+Words, phrases and sentence shapes that readers have learned to read as machine-written, with a plainer choice for each. 93 entries and 5 sentence patterns, as JSON and CSV, plus a tiny zero-dependency checker.
 
 It's the list behind [AI words and phrases to avoid](https://prose.is/learn/ai-words) and the free [AI tells checker](https://prose.is/tools/ai-tells) from [Prose](https://prose.is).
 
@@ -96,6 +96,34 @@ Avoiding a list also won't give a draft a voice. That comes from the other direc
 | synergy | Say what works better together, and how |
 | paramount | Most important |
 | plethora | Many, a lot of |
+| additionally | Also, or just start the sentence |
+| boasts | Has |
+| bolster | Support, strengthen |
+| garner | Get, win, earn |
+| interplay | Say how one thing affects the other |
+| enduring | Lasting, or say how long |
+| enhance | Improve, or say how |
+| highlight | Show, point out, or just say it |
+| emphasise | Stress, or just say it |
+| align with | Fit, match, agree with |
+| renowned | Known, famous, or say who knows it |
+| exemplify | Show, be an example of |
+| nestled | Is in, sits in |
+| valuable insights | Say what you learned |
+
+### Puffed-up phrases
+
+| Watch for | Try instead |
+|---|---|
+| serves as | Is |
+| stands as | Is |
+| in the heart of | In, or name the place |
+| deep dive | A close look, or just look |
+| deeply rooted | Old, long-standing, or say since when |
+| indelible mark | Say what changed, and for how long |
+| setting the stage for | Led to, made possible |
+| focal point | Centre, focus |
+| diverse array | Range, or list them |
 
 ### Throat-clearing openers
 
@@ -116,6 +144,10 @@ Avoiding a list also won't give a draft a voice. That comes from the other direc
 | needless to say | Then don't, or just say it |
 | whether you're a | Pick the reader you mean |
 | imagine a world | Describe the real one |
+| great question | Delete it and answer |
+| you're absolutely right | Say what was wrong and fix it |
+| certainly! | Delete it |
+| here's the thing | Delete it and say the thing |
 
 ### Announced endings
 
@@ -128,6 +160,10 @@ Avoiding a list also won't give a draft a voice. That comes from the other direc
 | i hope this helps | Delete it |
 | the bottom line | Say it without the label |
 | only time will tell | Say what you expect, or stop a sentence earlier |
+| despite these challenges | Say what happens next, or stop |
+| let me know if | Delete it |
+| feel free to | Delete it, or say what to do |
+| is there anything else | Delete it |
 
 ### Sentence shapes
 
@@ -156,6 +192,23 @@ Make it one plain sentence: “The team ships faster.”
 > No setup. No learning curve. Just results.
 
 Say what the reader gets, once.
+
+**“Not only X, but also Y”**
+
+> It's not only faster but also cheaper.
+
+Use “and”, or lead with the half that matters.
+
+## Sources
+
+Entries come from editing AI drafts and from research on which words language models overuse:
+
+- Wikipedia, [Signs of AI writing](https://en.wikipedia.org/wiki/Wikipedia:Signs_of_AI_writing), the field guide kept by WikiProject AI Cleanup.
+- Kobak et al., [Delving into LLM-assisted writing in biomedical publications through excess vocabulary](https://www.science.org/doi/10.1126/sciadv.adt3813), Science Advances, 2025.
+- Juzek and Ward, [Why does ChatGPT "delve" so much?](https://aclanthology.org/2025.coling-main.426.pdf), COLING 2025.
+- Reinhart et al., [Do LLMs write like humans?](https://pnas.org/doi/10.1073/pnas.2422455122), PNAS, 2025.
+
+Which words give a model away changes as models change. "Delve" peaked in 2023 and has mostly faded; "highlight", "enhance" and "showcase" took over. The list will move with them.
 
 ## Contributing
 

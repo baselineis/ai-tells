@@ -39,6 +39,29 @@ words,holistic*,holistic,"whole, complete, or name the parts"
 words,synerg*,synergy,"say what works better together, and how"
 words,paramount,paramount,most important
 words,plethora,plethora,"many, a lot of"
+words,additionally,additionally,"also, or just start the sentence"
+words,boasts,boasts,has
+words,bolster*,bolster,"support, strengthen"
+words,garner*,garner,"get, win, earn"
+words,interplay,interplay,say how one thing affects the other
+words,enduring,enduring,"lasting, or say how long"
+words,enhanc*,enhance,"improve, or say how"
+words,highlight*,highlight,"show, point out, or just say it"
+words,emphasi*,emphasise,"stress, or just say it"
+words,align with,align with,"fit, match, agree with"
+words,renowned,renowned,"known, famous, or say who knows it"
+words,exemplif*,exemplify,"show, be an example of"
+words,nestled,nestled,"is in, sits in"
+words,valuable insight*,valuable insights,say what you learned
+puffery,serves as,serves as,is
+puffery,stands as,stands as,is
+puffery,in the heart of,in the heart of,"in, or name the place"
+puffery,deep dive,deep dive,"a close look, or just look"
+puffery,deeply rooted,deeply rooted,"old, long-standing, or say since when"
+puffery,indelible mark,indelible mark,"say what changed, and for how long"
+puffery,setting the stage for,setting the stage for,"led to, made possible"
+puffery,focal point,focal point,"centre, focus"
+puffery,diverse array,diverse array,"range, or list them"
 openers,it's worth noting that,it's worth noting that,delete it and start with the point
 openers,it is worth noting that,it is worth noting that,delete it and start with the point
 openers,it's important to note,it's important to note,delete it and start with the point
@@ -54,6 +77,10 @@ openers,that being said,that being said,"but, still"
 openers,needless to say,needless to say,"then don't, or just say it"
 openers,whether you're a,whether you're a,pick the reader you mean
 openers,imagine a world,imagine a world,describe the real one
+openers,great question,great question,delete it and answer
+openers,you're absolutely right,you're absolutely right,say what was wrong and fix it
+openers,certainly!,certainly!,delete it
+openers,here's the thing,here's the thing,delete it and say the thing
 closers,in conclusion,in conclusion,end on your last real point
 closers,in summary,in summary,end on your last real point
 closers,to sum up,to sum up,end on your last real point
@@ -61,3 +88,7 @@ closers,at the end of the day,at the end of the day,delete it
 closers,i hope this helps,i hope this helps,delete it
 closers,the bottom line,the bottom line,say it without the label
 closers,only time will tell,only time will tell,"say what you expect, or stop a sentence earlier"
+closers,despite these challenges,despite these challenges,"say what happens next, or stop"
+closers,let me know if,let me know if,delete it
+closers,feel free to,feel free to,"delete it, or say what to do"
+closers,is there anything else,is there anything else,delete it

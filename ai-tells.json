@@ -212,6 +212,127 @@
           "find": "plethora",
           "label": "plethora",
           "instead": "many, a lot of"
+        },
+        {
+          "find": "additionally",
+          "label": "additionally",
+          "instead": "also, or just start the sentence"
+        },
+        {
+          "find": "boasts",
+          "label": "boasts",
+          "instead": "has"
+        },
+        {
+          "find": "bolster*",
+          "label": "bolster",
+          "instead": "support, strengthen"
+        },
+        {
+          "find": "garner*",
+          "label": "garner",
+          "instead": "get, win, earn"
+        },
+        {
+          "find": "interplay",
+          "label": "interplay",
+          "instead": "say how one thing affects the other"
+        },
+        {
+          "find": "enduring",
+          "label": "enduring",
+          "instead": "lasting, or say how long"
+        },
+        {
+          "find": "enhanc*",
+          "label": "enhance",
+          "instead": "improve, or say how"
+        },
+        {
+          "find": "highlight*",
+          "label": "highlight",
+          "instead": "show, point out, or just say it"
+        },
+        {
+          "find": "emphasi*",
+          "label": "emphasise",
+          "instead": "stress, or just say it"
+        },
+        {
+          "find": "align with",
+          "label": "align with",
+          "instead": "fit, match, agree with"
+        },
+        {
+          "find": "renowned",
+          "label": "renowned",
+          "instead": "known, famous, or say who knows it"
+        },
+        {
+          "find": "exemplif*",
+          "label": "exemplify",
+          "instead": "show, be an example of"
+        },
+        {
+          "find": "nestled",
+          "label": "nestled",
+          "instead": "is in, sits in"
+        },
+        {
+          "find": "valuable insight*",
+          "label": "valuable insights",
+          "instead": "say what you learned"
+        }
+      ]
+    },
+    {
+      "id": "puffery",
+      "name": "Puffed-up phrases",
+      "entries": [
+        {
+          "find": "serves as",
+          "label": "serves as",
+          "instead": "is"
+        },
+        {
+          "find": "stands as",
+          "label": "stands as",
+          "instead": "is"
+        },
+        {
+          "find": "in the heart of",
+          "label": "in the heart of",
+          "instead": "in, or name the place"
+        },
+        {
+          "find": "deep dive",
+          "label": "deep dive",
+          "instead": "a close look, or just look"
+        },
+        {
+          "find": "deeply rooted",
+          "label": "deeply rooted",
+          "instead": "old, long-standing, or say since when"
+        },
+        {
+          "find": "indelible mark",
+          "label": "indelible mark",
+          "instead": "say what changed, and for how long"
+        },
+        {
+          "find": "setting the stage for",
+          "label": "setting the stage for",
+          "instead": "led to, made possible"
+        },
+        {
+          "find": "focal point",
+          "label": "focal point",
+          "instead": "centre, focus"
+        },
+        {
+          "find": "diverse array",
+          "label": "diverse array",
+          "instead": "range, or list them"
         }
       ]
     },
@@ -293,6 +414,26 @@
           "find": "imagine a world",
           "label": "imagine a world",
           "instead": "describe the real one"
+        },
+        {
+          "find": "great question",
+          "label": "great question",
+          "instead": "delete it and answer"
+        },
+        {
+          "find": "you're absolutely right",
+          "label": "you're absolutely right",
+          "instead": "say what was wrong and fix it"
+        },
+        {
+          "find": "certainly!",
+          "label": "certainly!",
+          "instead": "delete it"
+        },
+        {
+          "find": "here's the thing",
+          "label": "here's the thing",
+          "instead": "delete it and say the thing"
         }
       ]
     },
@@ -334,6 +475,26 @@
           "find": "only time will tell",
           "label": "only time will tell",
           "instead": "say what you expect, or stop a sentence earlier"
+        },
+        {
+          "find": "despite these challenges",
+          "label": "despite these challenges",
+          "instead": "say what happens next, or stop"
+        },
+        {
+          "find": "let me know if",
+          "label": "let me know if",
+          "instead": "delete it"
+        },
+        {
+          "find": "feel free to",
+          "label": "feel free to",
+          "instead": "delete it, or say what to do"
+        },
+        {
+          "find": "is there anything else",
+          "label": "is there anything else",
+          "instead": "delete it"
         }
       ]
     }
@@ -366,6 +527,13 @@
       "pattern": "\\bno [^.!?,\\n]{2,30}[.,] no [^.!?,\\n]{2,30}[.,] (?:just|only|simply) ",
       "example": "No setup. No learning curve. Just results.",
       "instead": "Say what the reader gets, once."
+    },
+    {
+      "id": "not-only-but",
+      "name": "“Not only X, but also Y”",
+      "pattern": "\\bnot only\\b[^.!?\\n]{2,80}?\\bbut\\b",
+      "example": "It's not only faster but also cheaper.",
+      "instead": "Use “and”, or lead with the half that matters."
     }
   ]
 }
