@@ -1,6 +1,6 @@
 {
   "name": "ai-tells",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Words, phrases and sentence shapes that make writing read as AI-generated, with a plainer choice for each. JSON list plus a tiny checker.",
   "type": "module",
   "main": "index.js",
@@ -8,14 +8,29 @@
     ".": "./index.js",
     "./ai-tells.json": "./ai-tells.json"
   },
-  "files": ["index.js", "ai-tells.json", "ai-tells.csv", "LICENSE-DATA"],
+  "files": [
+    "index.js",
+    "ai-tells.json",
+    "ai-tells.csv",
+    "LICENSE-DATA"
+  ],
   "scripts": {
     "test": "node --test"
   },
   "engines": {
     "node": ">=20.10"
   },
-  "keywords": ["ai", "ai-writing", "llm", "chatgpt", "writing", "style-guide", "word-list", "ai-detection", "slop"],
+  "keywords": [
+    "ai",
+    "ai-writing",
+    "llm",
+    "chatgpt",
+    "writing",
+    "style-guide",
+    "word-list",
+    "ai-detection",
+    "slop"
+  ],
   "homepage": "https://prose.is/learn/ai-words",
   "repository": {
     "type": "git",
