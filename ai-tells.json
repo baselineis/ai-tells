@@ -1,0 +1,371 @@
+{
+  "name": "AI tells",
+  "description": "Words, phrases and sentence shapes readers have learned to read as machine-written, with a plainer choice for each.",
+  "homepage": "https://prose.is/learn/ai-words",
+  "checker": "https://prose.is/tools/ai-tells",
+  "license": "CC-BY-4.0",
+  "matching": {
+    "entries": "Case-insensitive, on word boundaries. A trailing * on `find` matches any ending (delv* finds delve, delves, delved, delving). An apostrophe matches ' or ’.",
+    "patterns": "`pattern` is a JavaScript regular expression source; run it with the flags gi."
+  },
+  "categories": [
+    {
+      "id": "words",
+      "name": "Stock vocabulary",
+      "entries": [
+        {
+          "find": "delv*",
+          "label": "delve",
+          "instead": "look at, dig into, examine"
+        },
+        {
+          "find": "tapestr*",
+          "label": "tapestry",
+          "instead": "mix, range, or name the actual things"
+        },
+        {
+          "find": "leverag*",
+          "label": "leverage",
+          "instead": "use"
+        },
+        {
+          "find": "robust",
+          "label": "robust",
+          "instead": "strong, reliable, or say what makes it so"
+        },
+        {
+          "find": "seamless*",
+          "label": "seamless",
+          "instead": "smooth, easy, or describe what happens"
+        },
+        {
+          "find": "unlock*",
+          "label": "unlock",
+          "instead": "get, open up, make possible"
+        },
+        {
+          "find": "realm*",
+          "label": "realm",
+          "instead": "field, area, world"
+        },
+        {
+          "find": "journey*",
+          "label": "journey",
+          "instead": "process, path, or just the steps"
+        },
+        {
+          "find": "myriad",
+          "label": "myriad",
+          "instead": "many, or give the number"
+        },
+        {
+          "find": "landscape*",
+          "label": "landscape",
+          "instead": "market, field, or name it"
+        },
+        {
+          "find": "testament",
+          "label": "testament",
+          "instead": "proof, sign, or show the evidence"
+        },
+        {
+          "find": "pivotal",
+          "label": "pivotal",
+          "instead": "important, or say why it matters"
+        },
+        {
+          "find": "crucial*",
+          "label": "crucial",
+          "instead": "important, needed, or say what breaks without it"
+        },
+        {
+          "find": "foster*",
+          "label": "foster",
+          "instead": "encourage, build, help"
+        },
+        {
+          "find": "underscor*",
+          "label": "underscore",
+          "instead": "show, stress"
+        },
+        {
+          "find": "showcas*",
+          "label": "showcase",
+          "instead": "show"
+        },
+        {
+          "find": "intricate*",
+          "label": "intricate",
+          "instead": "detailed, complicated"
+        },
+        {
+          "find": "vibrant",
+          "label": "vibrant",
+          "instead": "lively, busy, or describe it"
+        },
+        {
+          "find": "elevat*",
+          "label": "elevate",
+          "instead": "improve, raise"
+        },
+        {
+          "find": "embark*",
+          "label": "embark",
+          "instead": "start, begin"
+        },
+        {
+          "find": "harness*",
+          "label": "harness",
+          "instead": "use"
+        },
+        {
+          "find": "multifaceted",
+          "label": "multifaceted",
+          "instead": "varied, or list the facets"
+        },
+        {
+          "find": "comprehensive",
+          "label": "comprehensive",
+          "instead": "full, complete, or say what it covers"
+        },
+        {
+          "find": "nuanced",
+          "label": "nuanced",
+          "instead": "subtle, or state the nuance"
+        },
+        {
+          "find": "game-changer*",
+          "label": "game-changer",
+          "instead": "say what changed"
+        },
+        {
+          "find": "cutting-edge",
+          "label": "cutting-edge",
+          "instead": "new, or say what is new about it"
+        },
+        {
+          "find": "ever-evolving",
+          "label": "ever-evolving",
+          "instead": "changing, or cut it"
+        },
+        {
+          "find": "fast-paced",
+          "label": "fast-paced",
+          "instead": "busy, or cut it"
+        },
+        {
+          "find": "groundbreaking",
+          "label": "groundbreaking",
+          "instead": "new, first, or say what it did first"
+        },
+        {
+          "find": "transformative",
+          "label": "transformative",
+          "instead": "say what it changes"
+        },
+        {
+          "find": "meticulous*",
+          "label": "meticulous",
+          "instead": "careful, thorough"
+        },
+        {
+          "find": "bustling",
+          "label": "bustling",
+          "instead": "busy"
+        },
+        {
+          "find": "beacon",
+          "label": "beacon",
+          "instead": "example, guide"
+        },
+        {
+          "find": "supercharg*",
+          "label": "supercharge",
+          "instead": "speed up, improve"
+        },
+        {
+          "find": "streamlin*",
+          "label": "streamline",
+          "instead": "simplify, shorten"
+        },
+        {
+          "find": "empower*",
+          "label": "empower",
+          "instead": "let, help, give"
+        },
+        {
+          "find": "holistic*",
+          "label": "holistic",
+          "instead": "whole, complete, or name the parts"
+        },
+        {
+          "find": "synerg*",
+          "label": "synergy",
+          "instead": "say what works better together, and how"
+        },
+        {
+          "find": "paramount",
+          "label": "paramount",
+          "instead": "most important"
+        },
+        {
+          "find": "plethora",
+          "label": "plethora",
+          "instead": "many, a lot of"
+        }
+      ]
+    },
+    {
+      "id": "openers",
+      "name": "Throat-clearing openers",
+      "entries": [
+        {
+          "find": "it's worth noting that",
+          "label": "it's worth noting that",
+          "instead": "delete it and start with the point"
+        },
+        {
+          "find": "it is worth noting that",
+          "label": "it is worth noting that",
+          "instead": "delete it and start with the point"
+        },
+        {
+          "find": "it's important to note",
+          "label": "it's important to note",
+          "instead": "delete it and start with the point"
+        },
+        {
+          "find": "it is important to note",
+          "label": "it is important to note",
+          "instead": "delete it and start with the point"
+        },
+        {
+          "find": "in today's",
+          "label": "in today's",
+          "instead": "say what is true now, without the wind-up"
+        },
+        {
+          "find": "in the world of",
+          "label": "in the world of",
+          "instead": "name the subject and go"
+        },
+        {
+          "find": "in the realm of",
+          "label": "in the realm of",
+          "instead": "name the subject and go"
+        },
+        {
+          "find": "when it comes to",
+          "label": "when it comes to",
+          "instead": "start with the subject"
+        },
+        {
+          "find": "let's dive in",
+          "label": "let's dive in",
+          "instead": "delete it"
+        },
+        {
+          "find": "dive into",
+          "label": "dive into",
+          "instead": "look at, read, start"
+        },
+        {
+          "find": "at its core",
+          "label": "at its core",
+          "instead": "delete it, or say the core thing"
+        },
+        {
+          "find": "that being said",
+          "label": "that being said",
+          "instead": "but, still"
+        },
+        {
+          "find": "needless to say",
+          "label": "needless to say",
+          "instead": "then don't, or just say it"
+        },
+        {
+          "find": "whether you're a",
+          "label": "whether you're a",
+          "instead": "pick the reader you mean"
+        },
+        {
+          "find": "imagine a world",
+          "label": "imagine a world",
+          "instead": "describe the real one"
+        }
+      ]
+    },
+    {
+      "id": "closers",
+      "name": "Announced endings",
+      "entries": [
+        {
+          "find": "in conclusion",
+          "label": "in conclusion",
+          "instead": "end on your last real point"
+        },
+        {
+          "find": "in summary",
+          "label": "in summary",
+          "instead": "end on your last real point"
+        },
+        {
+          "find": "to sum up",
+          "label": "to sum up",
+          "instead": "end on your last real point"
+        },
+        {
+          "find": "at the end of the day",
+          "label": "at the end of the day",
+          "instead": "delete it"
+        },
+        {
+          "find": "i hope this helps",
+          "label": "i hope this helps",
+          "instead": "delete it"
+        },
+        {
+          "find": "the bottom line",
+          "label": "the bottom line",
+          "instead": "say it without the label"
+        },
+        {
+          "find": "only time will tell",
+          "label": "only time will tell",
+          "instead": "say what you expect, or stop a sentence earlier"
+        }
+      ]
+    }
+  ],
+  "patterns": [
+    {
+      "id": "em-dash",
+      "name": "Em dashes",
+      "pattern": "—|\\s--\\s",
+      "example": "The tool is fast — really fast — and simple.",
+      "instead": "Use a comma, a full stop, or brackets. One or two in a long piece is ordinary; one per paragraph is a tic."
+    },
+    {
+      "id": "not-x-but-y",
+      "name": "“It's not X, it's Y”",
+      "pattern": "\\b(?:it'?s|this is|that'?s|they'?re|we'?re) not (?:just |only |merely |simply |about )?[^.!?\\n]{2,60}?[,;:—-]+ ?(?:it'?s|it is|but|they'?re|we'?re|that'?s)\\b",
+      "example": "It's not just a tool, it's a partner.",
+      "instead": "Say the second half on its own. If the contrast is real, name who believes the first half."
+    },
+    {
+      "id": "question-reveal",
+      "name": "The question that answers itself",
+      "pattern": "\\b(?:the (?:best part|result|catch|problem|answer|kicker|upside|downside|truth|reality|good news|bad news)|sound familiar)\\?",
+      "example": "The result? A team that ships faster.",
+      "instead": "Make it one plain sentence: “The team ships faster.”"
+    },
+    {
+      "id": "no-x-no-y",
+      "name": "“No X. No Y. Just Z.”",
+      "pattern": "\\bno [^.!?,\\n]{2,30}[.,] no [^.!?,\\n]{2,30}[.,] (?:just|only|simply) ",
+      "example": "No setup. No learning curve. Just results.",
+      "instead": "Say what the reader gets, once."
+    }
+  ]
+}

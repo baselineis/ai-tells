@@ -1,0 +1,63 @@
+category,find,label,instead
+words,delv*,delve,"look at, dig into, examine"
+words,tapestr*,tapestry,"mix, range, or name the actual things"
+words,leverag*,leverage,use
+words,robust,robust,"strong, reliable, or say what makes it so"
+words,seamless*,seamless,"smooth, easy, or describe what happens"
+words,unlock*,unlock,"get, open up, make possible"
+words,realm*,realm,"field, area, world"
+words,journey*,journey,"process, path, or just the steps"
+words,myriad,myriad,"many, or give the number"
+words,landscape*,landscape,"market, field, or name it"
+words,testament,testament,"proof, sign, or show the evidence"
+words,pivotal,pivotal,"important, or say why it matters"
+words,crucial*,crucial,"important, needed, or say what breaks without it"
+words,foster*,foster,"encourage, build, help"
+words,underscor*,underscore,"show, stress"
+words,showcas*,showcase,show
+words,intricate*,intricate,"detailed, complicated"
+words,vibrant,vibrant,"lively, busy, or describe it"
+words,elevat*,elevate,"improve, raise"
+words,embark*,embark,"start, begin"
+words,harness*,harness,use
+words,multifaceted,multifaceted,"varied, or list the facets"
+words,comprehensive,comprehensive,"full, complete, or say what it covers"
+words,nuanced,nuanced,"subtle, or state the nuance"
+words,game-changer*,game-changer,say what changed
+words,cutting-edge,cutting-edge,"new, or say what is new about it"
+words,ever-evolving,ever-evolving,"changing, or cut it"
+words,fast-paced,fast-paced,"busy, or cut it"
+words,groundbreaking,groundbreaking,"new, first, or say what it did first"
+words,transformative,transformative,say what it changes
+words,meticulous*,meticulous,"careful, thorough"
+words,bustling,bustling,busy
+words,beacon,beacon,"example, guide"
+words,supercharg*,supercharge,"speed up, improve"
+words,streamlin*,streamline,"simplify, shorten"
+words,empower*,empower,"let, help, give"
+words,holistic*,holistic,"whole, complete, or name the parts"
+words,synerg*,synergy,"say what works better together, and how"
+words,paramount,paramount,most important
+words,plethora,plethora,"many, a lot of"
+openers,it's worth noting that,it's worth noting that,delete it and start with the point
+openers,it is worth noting that,it is worth noting that,delete it and start with the point
+openers,it's important to note,it's important to note,delete it and start with the point
+openers,it is important to note,it is important to note,delete it and start with the point
+openers,in today's,in today's,"say what is true now, without the wind-up"
+openers,in the world of,in the world of,name the subject and go
+openers,in the realm of,in the realm of,name the subject and go
+openers,when it comes to,when it comes to,start with the subject
+openers,let's dive in,let's dive in,delete it
+openers,dive into,dive into,"look at, read, start"
+openers,at its core,at its core,"delete it, or say the core thing"
+openers,that being said,that being said,"but, still"
+openers,needless to say,needless to say,"then don't, or just say it"
+openers,whether you're a,whether you're a,pick the reader you mean
+openers,imagine a world,imagine a world,describe the real one
+closers,in conclusion,in conclusion,end on your last real point
+closers,in summary,in summary,end on your last real point
+closers,to sum up,to sum up,end on your last real point
+closers,at the end of the day,at the end of the day,delete it
+closers,i hope this helps,i hope this helps,delete it
+closers,the bottom line,the bottom line,say it without the label
+closers,only time will tell,only time will tell,"say what you expect, or stop a sentence earlier"
