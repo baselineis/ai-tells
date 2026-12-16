@@ -38,7 +38,7 @@ This is a style check, not an AI detector. A person can write every one of these
 **The checker (Node 20.10+ or any bundler).**
 
 ```sh
-npm install github:baselineis/ai-tells
+npm install ai-tells
 ```
 
 ```js

@@ -8,7 +8,7 @@
     ".": "./index.js",
     "./ai-tells.json": "./ai-tells.json"
   },
-  "files": ["index.js", "ai-tells.json", "ai-tells.csv"],
+  "files": ["index.js", "ai-tells.json", "ai-tells.csv", "LICENSE-DATA"],
   "scripts": {
     "test": "node --test"
   },
